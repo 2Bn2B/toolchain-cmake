@@ -1,0 +1,1 @@
+C:/Users/Abdullah/.dotfiles/toolchains/clang_x86_64_mingw_toolchain.cmake

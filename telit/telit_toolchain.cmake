@@ -1,0 +1,1 @@
+C:/Users/Abdullah/.dotfiles/toolchains/telit_toolchain.cmake
